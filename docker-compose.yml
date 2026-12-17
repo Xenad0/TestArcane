@@ -2,8 +2,8 @@ services:
   adguard:
     image: adguard/adguardhome:latest
     volumes:
-      - /dev/sdb/adguard/work:/opt/adguardhome/work
-      - /dev/sdb/adguard/conf:/opt/adguardhome/conf
+      - /run/media/labor/Volumes/adguard/work:/opt/adguardhome/work
+      - /run/media/labor/Volumes/adguard/conf:/opt/adguardhome/conf
     ports:
       - "53:53/udp"
       - "80:80/tcp"
